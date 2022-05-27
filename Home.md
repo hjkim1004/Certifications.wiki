@@ -1,4 +1,4 @@
-# 💖 Certifications Wiki
+# 👑 Certifications Wiki
 Welcome to the Certifications wiki!
 
 <br>
